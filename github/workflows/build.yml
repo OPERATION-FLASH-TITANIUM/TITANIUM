@@ -1,0 +1,90 @@
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050505"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TITANIUM"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.16" />
+
+        <TextView
+            android:id="@+id/subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DIGITAL DISCIPLINE SYSTEM"
+            android:textColor="#858585"
+            android:textSize="10sp"
+            android:letterSpacing="0.18"
+            android:layout_marginTop="5dp" />
+
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your focus starts here."
+            android:textColor="#BDBDBD"
+            android:textSize="14sp"
+            android:padding="16dp"
+            android:background="#151515"
+            android:layout_marginTop="24dp" />
+
+        <Button
+            android:id="@+id/usageBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="APP USAGE &amp; DAILY REPORT" />
+
+        <Button
+            android:id="@+id/blockBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DISTRACTION CONTROL" />
+
+        <Button
+            android:id="@+id/studyBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="STUDY JOURNAL" />
+
+        <Button
+            android:id="@+id/vaultBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TITANIUM VAULT" />
+
+        <Button
+            android:id="@+id/reminderBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="STUDY REMINDERS" />
+
+        <Button
+            android:id="@+id/lockBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LOCK NOW" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Local-first • Stored on this device"
+            android:textColor="#666666"
+            android:textSize="11sp"
+            android:gravity="center"
+            android:paddingTop="24dp" />
+
+    </LinearLayout>
+</ScrollView>
